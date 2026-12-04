@@ -4,8 +4,8 @@ Daily MySQL practical exercises, SQL solutions, database design and learning evi
 
 ## Student Information
 
-- Name:
-- Register Number:
+- Name:Jim Abraham
+- Register Number:26PMC133
 - Programme: MCA
 - Academic Year: 2026-2027
 
