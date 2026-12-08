@@ -1,2 +1,2 @@
 UPDATE course
-SET fee = fee * 1.10;
+SET course_fee = course_fee * 1.10;

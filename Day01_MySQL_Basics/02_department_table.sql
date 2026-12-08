@@ -1,4 +1,4 @@
-/*
+ /*
 --------------------------------------------------
 Course       : MySQL Practical
 Session      : Day 01 - MySQL Basics
